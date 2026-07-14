@@ -1,0 +1,35 @@
+#header > img:nth-child(2) {
+    max-height: 40px !important;
+}
+
+/* after opening the sidebar */
+.css-14k6mw7 > img:nth-child(1) {
+    max-height: 40px !important;
+}
+
+/* Travel Buddy background */
+/* Travel Buddy background */
+body {
+    background: linear-gradient(rgba(15,23,42,0.45), rgba(15,23,42,0.45)),
+                url('/public/banner.jpeg') center/cover no-repeat fixed !important;
+}
+
+/* Message text color + readability */
+.MuiTypography-root, 
+.markdown-body,
+.markdown-body p,
+.markdown-body li {
+    color: #fdf6e3 !important;   /* warm cream, complements the sunset */
+    text-shadow: 0 1px 3px rgba(0,0,0,0.6);
+}
+
+/* Bold text (like "Ghats of Varanasi") in a warm gold accent */
+.markdown-body strong {
+    color: #fbbf24 !important;   /* golden accent matching the sun */
+}
+
+/* Slightly darken the message bubble background for contrast */
+.MuiPaper-root {
+    background-color: rgba(15,23,42,0.55) !important;
+    backdrop-filter: blur(4px);
+}
